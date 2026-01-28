@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quizzy - Smart Online Quiz App</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="app" class="app-container">
+        <!-- Navigation -->
+        <nav id="navbar" class="glass-nav hidden">
+            <div class="nav-content">
+                <div class="logo">
+                    <i class="fas fa-brain"></i>
+                    <span>Quizzy</span>
+                </div>
+                <div class="nav-links">
+                    <span id="user-display" class="user-info"></span>
+                    <button id="logout-btn" class="btn btn-icon" title="Logout">
+                        <i class="fas fa-sign-out-alt"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <main id="main-content" class="fade-in">
+            <!-- View Containers -->
+            <section id="auth-view" class="view"></section>
+            <section id="dashboard-view" class="view hidden"></section>
+            <section id="quiz-view" class="view hidden"></section>
+            <section id="admin-view" class="view hidden"></section>
+        </main>
+
+        <!-- Modals -->
+        <div id="modal-container" class="modal-overlay hidden">
+            <div class="modal glass-card">
+                <div id="modal-content"></div>
+            </div>
+        </div>
+
+        <!-- Toast Notifications -->
+        <div id="toast-container"></div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="db.js"></script>
+    <script src="quiz_engine.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
